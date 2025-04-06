@@ -102,4 +102,4 @@ Mesmo o `page-file.js` importando apenas o `Componente1`, os outros dois também
 
 ### Sugestão
 
-Manter apenas um ponto de origem do componente: dele próprio. E, se necessário, criar `alias` segementados, como: `@components/`, `@hooks`, e afins.
+Manter apenas um ponto de origem do componente: dele próprio. E, se necessário, criar `alias` segmentados, como: `@components`, `@hooks`, e afins.
