@@ -118,4 +118,4 @@ Em relação ao idioma, não há necessidade de fluência ou preocupação do se
 
 ## 7. `Pull Request`
 
-Não há um `template` indicando quais campos e informações devem conter na mensagem de `Pull Request`. Portanto, será criado um `template` que será aplicado automaticamente ao abrir uma nova `Pull Request`.
+Não há um `template` indicando quais campos e informações devem conter na mensagem de `Pull Request`. Portanto, será criado e aplicado automaticamente ao abrir uma nova `Pull Request`. A documentação sobre este assunto está [aqui](https://github.com/ipecode-br/abnmo-frontend/wiki/Pull-Request).
