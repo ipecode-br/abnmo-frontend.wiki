@@ -1,6 +1,8 @@
-- **Toda `Pull Request` deverá ser direcionada à branch `dev`.**
-- *Qualquer `Pull Request` direcionada à outra branch será ignorada e deletada.*
-- Deverá conter, em sua mensagem, informações sobre o contexto, o que foi realizado e uma descrição objetiva para auxiliar na compreensão e avaliação.
+- **Toda `Pull Request` deve ser direcionada à branch `dev`. Qualquer outra branch de destino será ignorada e a `PR` removida.**
+- **Nome**: utilize o mesmo nome da branch criada para sua tarefa. Exemplo: `feature/create-login-page`.
+- **Reviewers**: solicite a revisão do seu código pelo seu par, caso não tenha, solicite a revisão de Tech Leads.
+- **Labels**: adicione `labels` conforme sua categoria. Exemplo: `feature`, `fix`, `documentation`.
+- Deverá conter, em sua mensagem, informações sobre o contexto, o que foi realizado e uma descrição objetiva para auxiliar a compreensão e avaliação.
 
 Ao criar uma `Pull Request`, o template abaixo será automaticamente aplicado. Preencha, adicione ou remova informações conforme necessário.
 
