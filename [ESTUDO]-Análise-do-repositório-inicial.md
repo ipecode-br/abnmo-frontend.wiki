@@ -91,9 +91,9 @@ Utilizar a própria estrutura fornecida pelo `Next.js`, mantendo o padrão da su
 1. Aumenta consideravelmente tempo de `build`, pois ao importar apenas `um` componente re-exportado de um `barrel file`, todos os outros componentes são importados também, mesmo que não sejam utilizados. Exemplo: 
 ```js
 // barrel-file.js
-export const Componente1;
-export const Componente2;
-export const Componente3;
+export const Componente1
+export const Componente2
+export const Componente3
 
 // page-file.js
 import { Componente1 } from "barrel-file.js" 
