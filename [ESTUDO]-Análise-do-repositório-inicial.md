@@ -46,7 +46,7 @@ Um exemplo simples de problema: existir um componente de botão com o nome `butt
 
 ### Sugestão
 
-**Idioma**: nomes em `inglês` dos componentes. Atualmente é a prática comum do mercado, além de ser o idioma "universal" de tecnologia. Então serve como experiência para se acostumar com este padrão.
+**Idioma**: nomes dos componentes em `inglês`. Atualmente é a prática comum do mercado, além de ser o idioma "universal" de tecnologia. Então serve como experiência para se acostumar com este padrão.
 
 **Estilização**: adotar o padrão `kebab-case`. Ambientes como `Linux` e `MacOS` são `case-insensitive`, ou seja, o sistema não faz distinção entre letras maiúsculas e minúsculas. Logo um arquivo chamado `Button.tsx` e `button.tsx` será interpretado como o mesmo arquivo, gerando conflitos. O próprio `Git`, que é executado em ambiente `Linux`, não detecta mudanças ao nomear um arquivo `Nome.tsx` para `nome.tsx`.
 
