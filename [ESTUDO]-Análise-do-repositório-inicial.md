@@ -6,6 +6,8 @@ Esta análise irá levantar alguns pontos de atenção e sugestões de melhorias
 
 Após um consenso, deverá ser elaborada a documentação técnica da aplicação.
 
+Toda sugestão será bem-vinda, assim como eu (Juliano) estarei à disposição para quaisquer dúvidas.
+
 ---
 
 ## 1. Gerenciador de pacotes
