@@ -2,7 +2,9 @@ _Este documento está em desenvolvimento._
 
 ---
 
-Esta análise irá levantar alguns pontos de atenção e sugestões de melhorias que devem ser avaliadas pela equipe em conjunto. Após um consenso, deverá ser elaborada a documentação técnica da aplicação.
+Esta análise irá levantar alguns pontos de atenção e sugestões de melhorias que devem ser avaliadas pela equipe em conjunto. O objetivo principal é criar um ambiente de desenvolvimento agradável para a equipe, tornando o processo mais fluído e organizado.
+
+Após um consenso, deverá ser elaborada a documentação técnica da aplicação.
 
 ---
 
@@ -85,7 +87,7 @@ Utilizar a própria estrutura fornecida pelo `Next.js`, mantendo o padrão da su
 
 ## 5. Uso de `barrel files`
 
-`Barrel files` são arquivos que re-exportam outros arquivos e são úteis úteis para centralizar a importação a partir de um ponto. Porém, isso tem alguns custos e brechas:
+`Barrel files` são arquivos que re-exportam outros arquivos e são úteis para centralizar a importação a partir de um ponto. Porém, isso tem alguns custos e brechas:
 1. Aumenta consideravelmente tempo de `build`, pois ao importar apenas `um` componente re-exportado de um `barrel file`, todos os outros componentes são importados também, mesmo que não sejam utilizados. Exemplo: 
 ```js
 // barrel-file.js
@@ -96,10 +98,24 @@ export const Componente3;
 // page-file.js
 import { Componente1 } from "barrel-file.js" 
 ```
-Mesmo o `page-file.js` importando apenas o `Componente1`, os outros dois também serão importados.
+> Mesmo o `page-file.js` importando apenas o `Componente1`, os outros dois também serão importados.
 
-2. Não há nada que impeça outra pessoa de importar o componente diretamente do seu arquivo de origem ao invés do `barrel-file`. A garantia seria da pessoa que aprovará esse código, abrindo brechas.
+2. Não há nada que impeça outra pessoa de importar o componente diretamente do seu arquivo de origem ao invés do `barrel-file`. A garantia será da pessoa que aprovará esse código, o que acaba abrindo brechas.
 
 ### Sugestão
 
-Manter apenas um ponto de origem do componente: dele próprio. E, se necessário, criar `alias` segmentados, como: `@components`, `@hooks`, e afins.
+Manter apenas um ponto de origem do componente: ele próprio. E, se necessário, criar `alias` segmentados, como: `@components`, `@hooks`, e afins.
+
+## 6. `Commit`
+
+O projeto atual possui `commits` em português e inglês, além de não possuir um padrão estabelecido.
+
+### Sugestão
+
+Aplicar o padrão de [`Conventional Commits`](https://www.conventionalcommits.org/en/v1.0.0/), tornando padrão o idioma `inglês`. Assim o projeto se alinha com o que é praticado no mercado e serve de experiência para toda a equipe.
+
+Em relação ao idioma, não há necessidade de fluência ou preocupação do seu nível. Quando tiver dúvidas, basta usar o Google Tradutor ou solicitar ajuda. Não será avaliado (e nem deverá ser) o nível de inglês de ninguém da equipe.
+
+## 7. `Pull Request`
+
+Não há um `template` indicando quais campos e informações devem conter na mensagem de `Pull Request`. Portanto, será criado um `template` que será aplicado automaticamente ao abrir uma nova `Pull Request`.
