@@ -1,7 +1,3 @@
-_Este documento está em desenvolvimento._
-
----
-
 Esta análise irá levantar alguns pontos de atenção e sugestões de melhorias que devem ser avaliadas pela equipe em conjunto. O objetivo principal é criar um ambiente de desenvolvimento agradável para a equipe, tornando o processo mais fluído e organizado.
 
 Após um consenso, deverá ser elaborada a documentação técnica da aplicação.
