@@ -9,9 +9,9 @@ Este documento descreve o fluxo de trabalho adotado para o desenvolvimento da ap
 O repositório possui 3 branches principais:
 
 1. **`main`**  
-- Representa a versão estável e pronta para produção;
-- Todo código aqui foi validado pelo time de QA;
-- Corresponde à última release disponível.
+  - Representa a versão estável e em produção;
+  - Todo código aqui foi validado pelo time de QA;
+  - Corresponde à última _release_ disponível.
 
 2. **`dev`**  
   - Branch de integração contínua;
@@ -27,17 +27,18 @@ O repositório possui 3 branches principais:
 
 ### 1. Criação de Novas Branches
 
-- Todas as novas branches devem ser criadas **a partir da `dev`**
+- Todas as novas branches devem ser criadas **a partir da `dev`**;
 - Padrão de nomenclatura:
   - `feature/nome-da-feature` (para novas funcionalidades);
   - `fix/nome-do-fix` (para correções);
   - `hotfix/nome-do-hotfix` (para correções críticas de produção);
-  - Dúvidas: consulte o padrão de nomenclaturas do `Git Flow`.
+  - Dúvidas: consulte o padrão de nomenclaturas do *Git Flow*.
 
 ```bash
 git checkout dev
 git pull origin dev
 git checkout -b feature/nova-feature
+```
 
 ### 2. Submissão de Código
 
@@ -75,9 +76,11 @@ Para correções críticas em produção:
 
 ## Diagrama do Fluxo
 
-branch-de-trabalh → PR → dev → homolog → main (produção)
-                          ↑       ↓
-                          └───────┘
+```
+branch-de-trabalho → PR → dev → homolog → main (produção)
+                           ↑       ↓
+                           └───────┘
+```
 
 **Observações Importantes**:
 - Nunca commitar diretamente nas branches principais;
