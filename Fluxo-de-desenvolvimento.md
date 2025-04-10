@@ -2,7 +2,7 @@ _Documento em desenvolvimento._
 
 ---
 
-Este documento descreve o fluxo de trabalho adotado para o desenvolvimento da aplicação, seguindo as práticas do **Git Flow** com algumas adaptações.
+Este documento descreve o fluxo de trabalho adotado para o desenvolvimento da aplicação, seguindo as práticas do *Git Flow* com algumas adaptações.
 
 ## Branches Principais
 
