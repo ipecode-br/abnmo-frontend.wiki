@@ -83,6 +83,6 @@ branch-de-trabalho → PR → dev → homolog → main (produção)
 ```
 
 **Observações Importantes**:
-- Nunca _commitar_ diretamente nas branches principais;
+- Nunca realizar _commits_ diretamente nas branches principais;
 - Manter histórico limpo (evitar merges desnecessários);
 - Sempre atualizar a branch local antes de criar novas branches.
