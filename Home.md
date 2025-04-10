@@ -1,4 +1,4 @@
-# Sistema de Gerenciamento de Pacientes da ABNMO
+# Gestão Conecta ABNMO | Sistema de Gerenciamento de Pacientes
 
 ## Documentação Técnica da Aplicação Front-End
 
