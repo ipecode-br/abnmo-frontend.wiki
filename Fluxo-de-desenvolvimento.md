@@ -9,19 +9,19 @@ Este documento descreve o fluxo de trabalho adotado para o desenvolvimento da ap
 O repositório possui 3 branches principais:
 
 1. **`main`**  
-   - Representa a versão estável e pronta para produção;
-   - Todo código aqui foi validado pelo time de QA;
-   - Corresponde à última release disponível.
+- Representa a versão estável e pronta para produção;
+- Todo código aqui foi validado pelo time de QA;
+- Corresponde à última release disponível.
 
 2. **`dev`**  
-   - Branch de integração contínua;
-   - Contém as últimas funcionalidades desenvolvidas e testadas;
-   - Base para criação de novas branches.
+  - Branch de integração contínua;
+  - Contém as últimas funcionalidades desenvolvidas e testadas;
+  - Base para criação de novas branches.
 
 3. **`homolog`**  
-   - Branch de homologação/qualidade;
-   - Versão candidata à produção;
-   - Utilizada pelo time de QA para validação.
+  - Branch de homologação/qualidade;
+  - Versão candidata à produção;
+  - Utilizada pelo time de QA para validação.
 
 ## Fluxo de Trabalho
 
