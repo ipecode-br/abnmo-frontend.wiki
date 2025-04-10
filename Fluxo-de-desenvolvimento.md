@@ -54,14 +54,14 @@ git push origin feature/nova-feature
 
 Todo PR deve ser revisado por pelo menos um membro do time e pelo Tech Lead.
 
-Aprovações necessárias antes do merge:
+#### Aprovações necessárias antes do merge:
 - Code review aprovado;
 - Passar pelos testes e build;
 - Resolução de conflitos (se aplicável).
 
 ### 4. Homologação
 
-Periodicamente (ou quando necessário):
+Periodicamente ou quando necessário:
 1. A branch `dev` é mesclada na `homolog`;
 2. Time de QA realiza testes;
 
@@ -83,6 +83,6 @@ branch-de-trabalho → PR → dev → homolog → main (produção)
 ```
 
 **Observações Importantes**:
-- Nunca commitar diretamente nas branches principais;
+- Nunca _commitar_ diretamente nas branches principais;
 - Manter histórico limpo (evitar merges desnecessários);
 - Sempre atualizar a branch local antes de criar novas branches.
