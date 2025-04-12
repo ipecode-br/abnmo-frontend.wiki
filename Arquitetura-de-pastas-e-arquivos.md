@@ -15,6 +15,45 @@ Contém Server Actions do Next.js executadas no lado do servidor.
 ### `src/app/`
 Estrutura de roteamento baseado no sistema de arquivos (App Router):
 
+### `src/config/`
+Arquivos de configuração global:
+- Configurações de tema
+- Variáveis de ambiente validadas
+- Configurações de features
+
+### `src/constants/`
+Valores imutáveis utilizados globalmente:
+- Chaves de localStorage
+- Valores mínimos/máximos
+- Enums compartilhados
+- Textos estáticos
+
+### `src/helpers/`
+Funções utilitárias globais:
+- Formatação de dados
+- Normalização de strings
+- Cálculos reutilizáveis
+- Validações comuns
+
+### `src/http/`
+Configuração de clientes HTTP e chamadas API:
+- Instância do Axios/Fetch
+- Tipagens de endpoints
+- Interceptores
+- Serviços API organizados por domínio
+
+### `src/lib/`
+Configurações e wrappers de bibliotecas:
+- Inicialização de analytics
+- Configurações de UI libraries
+- Hooks customizados de libs
+
+### `src/types/`
+Tipagens TypeScript globais:
+- Tipos de dados da aplicação
+- Props de componentes compartilhados
+- Tipos de retorno de API
+
 ### `src/utils/`
 Utilitários diversos:
 - Dados mock para desenvolvimento;
