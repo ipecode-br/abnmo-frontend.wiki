@@ -6,14 +6,21 @@ Este documento descreve a organização de pastas e arquivos do projeto, seguind
 
 ## 📂 Detalhamento das Pastas
 
-#### `public/`
+### `public/`
 Armazena arquivos estáticos acessíveis publicamente como imagens, ícones, etc.
 
-#### `src/actions/`
+### `src/actions/`
 Contém Server Actions do Next.js executadas no lado do servidor.
 
-#### `src/app/`
+### `src/app/`
 Estrutura de roteamento baseado no sistema de arquivos (App Router):
+
+### `src/utils/`
+Utilitários diversos:
+- Dados mock para desenvolvimento;
+- Funções de geração de dados;
+- Test helpers;
+- Scripts utilitários.
 
 
 ## 🏷 Convenções Importantes
