@@ -4,7 +4,58 @@ _Este documento está em desenvolvimento._
 
 Este documento descreve a organização de pastas e arquivos do projeto, seguindo as convenções do Next.js com algumas adaptações para melhor manutenibilidade.
 
-## 📂 Detalhamento das Pastas
+## 📂 Estrutura de pastas e arquivos
+
+```
+├── public/
+    └── folder/
+        └── file-name.svg
+├── src/
+    ├── actions/
+    │   ├── folder/
+    │   │   └── action-name.ts
+    │   └── action-name.ts
+    ├── app/
+    │   ├── (wrapper)/
+    │   │   ├── layout.tsx
+    │   │   └── page/
+    │   │       └── page.tsx
+    │   ├── route-name/
+    │   │   └── page.tsx
+    │   ├── icon.png
+    │   ├── layout.tsx
+    │   ├── not-found.tsx
+    │   └── opengraph-image.jpg
+    ├── components/
+    │   ├── ui/
+    │   │   └── component-name.tsx
+    │   ├── global/
+    │   │   ├── folder/
+    │   │   │   └── component-name.tsx
+    │   │   └── component-name.tsx
+    │   └── utility/
+    │       └── component-name.tsx
+    ├── config/
+    │   └── config-file.ts
+    ├── constants/
+    │   └── constant-file.ts
+    ├── helpers/
+    │   └── helper-function.ts
+    ├── http/
+    │   ├── folder/
+    │   │   └── http-function.ts
+    │   └── http-function.ts
+    ├── lib/
+    │   ├── api.ts
+    │   └── fonts.ts
+    ├── styles/
+    │   └── globals.css
+    ├── types/
+    │   └── type.d.ts
+    └── middleware.ts
+```
+
+## 📂 Detalhamento das pastas e arquivos
 
 ### `public/`
 Armazena arquivos estáticos acessíveis publicamente como imagens, ícones, etc.
