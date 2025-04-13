@@ -16,9 +16,15 @@ Este documento descreve a organização de pastas e arquivos do projeto, seguind
     │   │   └── action-name.ts
     │   └── action-name.ts
     ├── app/
-    │   ├── (wrapper)/
+    │   ├── wrapper/
     │   │   ├── layout.tsx
     │   │   └── page/
+    │   │       ├── _component/
+    │   │       │   └── component-name.tsx
+    │   │       ├── hooks/
+    │   │       │   └── hook-name.tsx
+    │   │       ├── helpers/
+    │   │       │   └── helper-name.tsx
     │   │       └── page.tsx
     │   ├── route-name/
     │   │   └── page.tsx
@@ -57,65 +63,63 @@ Este documento descreve a organização de pastas e arquivos do projeto, seguind
 
 ## 📂 Detalhamento das pastas e arquivos
 
-### `public/`
-Armazena arquivos estáticos acessíveis publicamente como imagens, ícones, etc.
+- ### `public/`:
+  - Contém arquivos estáticos acessíveis diretamente pela URL. Útil para imagens, ícones, fontes e outros ativos públicos.
 
-### `src/actions/`
-Contém Server Actions do Next.js executadas no lado do servidor.
+- ### `src/`:
+  - Diretório principal do código-fonte da aplicação.
 
-### `src/app/`
-Estrutura de roteamento baseado no sistema de arquivos (App Router):
+- ### `src/actions/`
+  - Contém funções assíncronas responsáveis por lidar com ações do lado do servidor, como formulários ou operações específicas.
+  - `action-name.ts`: Ações isoladas.
+  - `folder/action-name.ts`: Ações organizadas em subpastas por domínio/contexto.
 
-### `src/config/`
-Arquivos de configuração global:
-- Configurações de tema
-- Variáveis de ambiente validadas
-- Configurações de features
+- ### `src/app/`
+  - Pasta principal de rotas da aplicação, conforme o modelo de App Router do Next.js.
+  - `wrapper/`: Layouts e páginas genéricas reutilizáveis.
+    - `layout.tsx`: Define a estrutura visual compartilhada (wrapper).
+    - `route-name/page.tsx`: Página associada a esse layout.
+  - `route-name/page.tsx`: Define a rota específica da aplicação.
+  - `icon.png`: Ícone padrão da aplicação (favicon).
+  - `layout.tsx`: Layout raiz da aplicação.
+  - `not-found.tsx`: Página personalizada de "404 - Not Found".
+  - `opengraph-image.jpg`: Imagem utilizada para compartilhamento em redes sociais (Open Graph).
 
-### `src/constants/`
-Valores imutáveis utilizados globalmente:
-- Chaves de localStorage
-- Valores mínimos/máximos
-- Enums compartilhados
-- Textos estáticos
+- ### `src/components/`
+  - Componentes reutilizáveis organizados por tipo ou escopo.
+  - `ui/`: Componentes básicos e reutilizáveis de interface (botões, inputs, etc.).
+  - `global/`: Componentes que aparecem em diversas partes da aplicação (ex: cabeçalhos, rodapés).
+  - `folder/`: Subgrupos de componentes globais.
 
-### `src/helpers/`
-Funções utilitárias globais:
-- Formatação de dados
-- Normalização de strings
-- Cálculos reutilizáveis
-- Validações comuns
+- ### `src/config/`
+  - Arquivos de configuração da aplicação (ex: integrações, variáveis de ambiente, etc.).
 
-### `src/http/`
-Configuração de clientes HTTP e chamadas API:
-- Instância do Axios/Fetch
-- Tipagens de endpoints
-- Interceptores
-- Serviços API organizados por domínio
+- ### `src/constants/`
+  - Contém constantes utilizadas em múltiplas partes da aplicação, como chaves, nomes de rotas, etc.
 
-### `src/lib/`
-Configurações e wrappers de bibliotecas:
-- Inicialização de analytics
-- Configurações de UI libraries
-- Hooks customizados de libs
+- ### `src/helpers/`
+  - Funções utilitárias que auxiliam no processamento de dados e lógica de negócio.
 
-### `src/types/`
-Tipagens TypeScript globais:
-- Tipos de dados da aplicação
-- Props de componentes compartilhados
-- Tipos de retorno de API
+- ### `src/http/`
+  - Funções e abstrações para chamadas HTTP, como requisições para APIs externas.
+    - `http-function.ts`: Funções de fetch ou integração com serviços externos.
+    - `folder/http-function.ts`: Organização por domínio de negócio.
 
-### `src/utils/`
-Utilitários diversos:
-- Dados mock para desenvolvimento;
-- Funções de geração de dados;
-- Test helpers;
-- Scripts utilitários.
+- ### `src/lib/`
+  - Bibliotecas e arquivos de utilidade geral.
+    - `api.ts`: Configurações ou instâncias para requisições a APIs.
+    - `fonts.ts`: Configuração de fontes utilizadas na aplicação.
+
+- ### `src/types/`
+  - Definições de tipos e interfaces TypeScript globais utilizados em todo o projeto.
+
+- ### `middleware.ts`
+  - Middleware da aplicação, utilizado para redirecionamentos ou manipulação de requisições/respostas no servidor.
 
 
 ## 🏷 Convenções Importantes
 
-1. Nomes de de paastas e arquivos em `kebab-case`;
+1. Nomes de de pastas e arquivos em `kebab-case`;
 2. Pastas de rotas em português;
 3. Nome dos componentes em `PascalCase`;
-4. Tipos compartilhados sempre em `src/types/`
+4. Tipos compartilhados sempre em `src/types/`.
