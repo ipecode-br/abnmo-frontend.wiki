@@ -1,7 +1,3 @@
-_Este documento está em desenvolvimento._
-
----
-
 Este documento descreve a organização de pastas e arquivos do projeto, seguindo as convenções do Next.js com algumas adaptações para melhor manutenibilidade.
 
 ## 📂 Estrutura de pastas e arquivos
