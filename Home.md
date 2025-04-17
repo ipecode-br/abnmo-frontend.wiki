@@ -1,4 +1,4 @@
-# Gestão Conecta ABNMO
+# Sistema Viver Melhor - SVM
 
 ## Documentação Técnica da Aplicação Front-End
 
